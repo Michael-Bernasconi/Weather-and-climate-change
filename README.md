@@ -6,7 +6,7 @@ The project integrates heterogeneous data sources (open data, meteorological API
 
 ---
 
-## 🎯 Project Objective
+## Project Objective
 
 The main objective is to build a Knowledge Graph capable of:
 
@@ -19,7 +19,7 @@ The domain of interest is the **Trentino** region, with a primary temporal focus
 
 ---
 
-## 🧠 Methodology
+## Methodology
 
 The project follows the phases of the **iTelos** methodology:
 
@@ -44,7 +44,7 @@ The project follows the phases of the **iTelos** methodology:
 
 ---
 
-## 📊 Data Sources
+## Data Sources
 
 The main data sources used are:
 
@@ -59,7 +59,7 @@ The datasets were cleaned, normalized, and integrated before being transformed i
 
 ---
 
-## 🔍 Project Output
+## Project Output
 
 The repository provides:
 
@@ -75,7 +75,7 @@ The Knowledge Graph is ready to be loaded into **GraphDB** or any RDF-compatible
 
 ---
 
-## 🛠️ Tools and Technologies
+## Tools and Technologies
 
 - **OWL / RDF / Turtle**
 - **Karma** (data mapping)
@@ -89,7 +89,7 @@ The Knowledge Graph is ready to be loaded into **GraphDB** or any RDF-compatible
 
 ---
 
-## 👥 Authors
+## Authors
 
 Project developed within the course **KGE 2025 – Weather and Climate Change**  
 Department of Engineering and Information Science – University of Trento
@@ -99,7 +99,7 @@ Department of Engineering and Information Science – University of Trento
 
 ---
 
-## 📄 License
+## License
 
 This project is released **for academic and educational use only**.  
 Please refer to the individual data sources for their respective licenses.
